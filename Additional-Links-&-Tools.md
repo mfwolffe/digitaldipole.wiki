@@ -28,7 +28,8 @@
 
 
 ### Other
-* [FontAwesome | Icons](https://fontawesome.com) (I have an account)
+* [FontAwesome | Icons](https://fontawesome.com)
+     * Kit Code: `a655910996`
 * [Aceternity](https://ui.aceternity.com/components) (needs tailwindcss. I tinkered with it, seems it would involve rescaffolding).
 * [Interactive Animated Icons (extension of fontawesome)](https://l-lin.github.io/font-awesome-animation/)
 * [Nerd Fonts](https://www.nerdfonts.com)
